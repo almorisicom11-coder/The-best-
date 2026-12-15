@@ -29,8 +29,8 @@ const repos = [
   {
     name: "Actions-Nexo",
     category: "أتمتة العمل",
-    description: "واجهة وأتمتة مبنية على GitHub Actions لتشغيل عمليات المستودع وتنظيم سير العمل.",
-    tags: ["GitHub", "Actions", "HTML"],
+    description: "اكشن نيكسو: موقع Nexo بالعربية، يعرض مشاريعك وأدواتك مع بحث وتصنيفات، ويربط الزوار بمتجر نيكسو.",
+    tags: ["Nexo", "HTML", "Tailwind"],
     accent: "#ff7b72",
     icon: "AN",
     featured: 4
