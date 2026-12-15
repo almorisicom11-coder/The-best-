@@ -217,7 +217,11 @@ grid.addEventListener("click", async event => {
 });
 
 document.querySelector("#themeButton").addEventListener("click", () => {
-  document.body.classList.toggle("light");
+  document.body.classList.toggle("dark");
+  document.querySelector('meta[name="theme-color"]').setAttribute(
+    "content",
+    document.body.classList.contains("dark") ? "#1c1e54" : "#ffffff"
+  );
 });
 
 renderFilters();
